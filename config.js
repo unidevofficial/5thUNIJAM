@@ -15,15 +15,15 @@ const VENUE_MAP_EMBED_SRC =
 
 export default {
   meta: {
-    title: "제 5회 UNIJAM",
-    description: "제 5회 UNIJAM",
+    title: "제5회 UNIJAM",
+    description: "제5회 UNIJAM",
     themeColor: "#000000",
   },
 
   /* ---------- 상단: 카운트다운 ---------- */
   event: {
-    titleBefore: "제 5회 UNIJAM with {logo} 개최까지", // D-day 앞 문구 ({logo} = 파트너 로고 자리)
-    titleAfter: "제 5회 UNIJAM with {logo} 진행 중",   // 시작 후 표시 문구
+    titleBefore: "제5회 UNIJAM with {logo} 개최까지", // D-day 앞 문구 ({logo} = 파트너 로고 자리)
+    titleAfter: "제5회 UNIJAM with {logo} 진행 중",   // 시작 후 표시 문구
     partnerLogo: "assets/images/com2us-logo-white.svg", // 하양 컴투스 로고 (원본: assets/컴투스 로고.svg)
     partnerName: "컴투스",
     // 개최 일시 (한국 시간). 이 값을 기준으로 D-day를 셉니다.

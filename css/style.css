@@ -162,7 +162,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- 하단 로고 ---------- */
 .bottom {
-  position: fixed; inset: auto 0 0 0; z-index: 20; text-align: center; pointer-events: none;
+  position: fixed; inset: auto 0 0 0; z-index: 50; text-align: center; pointer-events: none;
   padding: 0 var(--pad) calc(var(--pad) + env(safe-area-inset-bottom));
 }
 .logo {
