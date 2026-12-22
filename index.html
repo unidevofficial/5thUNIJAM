@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>제 5회 UNIJAM</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#000000">
+  <!-- 레트로 터미널 글꼴: VT323(영문·숫자) + Galmuri11(한글 픽셀) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="stage" id="stage" aria-hidden="true"></div>
+  <div class="crt" aria-hidden="true"></div>
+
+  <!-- 상단: 남은 시간 패널 -->
+  <header class="top">
+    <p class="top__eyebrow">
+      <span id="countTitle"></span>
+      <b class="top__dday" id="dday">D-□</b>
+    </p>
+    <div class="timer" id="timer" role="timer" aria-live="off">
+      <div class="timer__unit"><div class="timer__card" data-unit="d"></div><span class="timer__label">DAYS</span></div>
+      <span class="timer__colon" aria-hidden="true">:</span>
+      <div class="timer__unit"><div class="timer__card" data-unit="h"></div><span class="timer__label">HOURS</span></div>
+      <span class="timer__colon" aria-hidden="true">:</span>
+      <div class="timer__unit"><div class="timer__card" data-unit="m"></div><span class="timer__label">MINUTES</span></div>
+      <span class="timer__colon" aria-hidden="true">:</span>
+      <div class="timer__unit"><div class="timer__card" data-unit="s"></div><span class="timer__label">SECONDS</span></div>
+    </div>
+    <p class="top__sub" id="subtitle"></p>
+  </header>
+
+  <!-- 가운데: 클릭 포인트 + 연결선 + 정보 상자 -->
+  <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+  <div class="spots" id="spots"></div>
+
+  <div class="loader" id="loader"><span>LOADING MODEL</span><b id="loaderPct">0%</b></div>
+  <p class="hint" id="hint">&gt; 드래그해서 회전 · 포인트를 눌러 정보 보기<span class="cursor">_</span></p>
+
+  <!-- 하단: 로고 -->
+  <footer class="bottom">
+    <a class="logo" id="logo"></a>
+  </footer>
+
+  <!-- 정보 창 -->
+  <div class="panel" id="panel" hidden>
+    <div class="panel__win" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+      <div class="panel__bar">
+        <span id="panelTitle"></span>
+        <button class="panel__close" id="panelClose" aria-label="닫기">[X]</button>
+      </div>
+      <figure class="panel__media" id="panelMedia" hidden></figure>
+      <div class="panel__lines" id="panelLines"></div>
+      <div class="panel__actions">
+        <a class="btn btn--primary panel__link" id="panelLink" target="_blank" rel="noopener" hidden></a>
+        <button class="btn" type="button" id="panelDone">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">이 페이지는 JavaScript가 필요합니다.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
