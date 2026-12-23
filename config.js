@@ -72,7 +72,7 @@ export default {
         "> INSTAGRAM",
         "",
         "[후원사]",
-        "Com2uS",
+        "Com2uS, 게임문화재단",
       ],
       lineLinks: {
         "> INSTAGRAM": "https://www.instagram.com/unidev.official/",
