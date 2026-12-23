@@ -193,9 +193,11 @@ function openPanel(i) {
   ol.replaceChildren(...(h.lines || []).filter((t) => Array.isArray(t) ? t.some(filled) : t === "" || filled(t)).map((t) => {
     if (!Array.isArray(t)) {
       const para = el("p", "panel__p");
-      if (filled(h.linesLink)) {
+      const href = h.lineLinks?.[t] ?? h.linesLink;
+
+      if (filled(href)) {
         const a = el("a", "panel__textlink", t);
-        a.href = h.linesLink; a.target = "_blank"; a.rel = "noopener";
+        a.href = href; a.target = "_blank"; a.rel = "noopener";
         para.append(a);
       } else para.textContent = t === "" ? "\u00A0" : t;
       return para;

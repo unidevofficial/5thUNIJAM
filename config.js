@@ -36,7 +36,7 @@ export default {
   logo: {
     image: "assets/images/unidev-logo-white.png", // 하양 로고 (원본: assets/UNIDEV_Logo.png)
     text: "UNIDEV",
-    url: "",   // 로고 클릭 시 이동할 링크 (비우면 링크 없음)
+    url: "https://www.unidev.kr/",   // 로고 클릭 시 이동할 링크 (비우면 링크 없음)
   },
 
   /* ---------- 가운데: 3D 모델 ---------- */
@@ -69,10 +69,14 @@ export default {
         "",
         "[주최 / 주관]",
         "UNIDEV",
+        "> INSTAGRAM",
         "",
         "[후원사]",
         "Com2uS",
       ],
+      lineLinks: {
+        "> INSTAGRAM": "https://www.instagram.com/unidev.official/",
+      },
     },
     {
       pos: [1, 0.25, 1],
