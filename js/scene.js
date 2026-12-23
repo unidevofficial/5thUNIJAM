@@ -166,7 +166,7 @@ export function initHero(container, opts = {}, cb = {}) {
     if (!drag || drag.id !== e.pointerId) return;
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
     drag.x = e.clientX; drag.y = e.clientY;
-    orbit.vTheta = -dx * 0.006;
+    orbit.vTheta = dx * 0.006;
     orbit.vPhi = -dy * 0.004;
     lastInteract = performance.now();
     cb.onInteract && cb.onInteract();
